@@ -10,7 +10,7 @@ Software Engineer at **Thmanyah**, focused on reliable backend systems, transact
 | **Infra & Quality** | Docker, GitHub Actions, Jest, API Integration Testing |
 
 #### Selected Work
-* **[farm-bundle-tracker](https://github.com/LaithAlnajjar/farm-bundle-tracker)** ([Live Demo](https://app.bundle-tracker.com)) — NestJS 11 & PostgreSQL 16 system using row-level locking (`SELECT ... FOR UPDATE`) to eliminate double-claims under concurrent load, backed by Jest integration tests and GitHub Actions CI.
+* **[farm-bundle-tracker](https://github.com/LaithAlnajjar/farm-bundle-tracker)** ([Live Demo](https://app.bundle-tracker.com)) — NestJS 11 & PostgreSQL 16 system to track bundles with friends using best practices and clean architecture.
 * **[personal-finance-tracker (Expensia)](https://github.com/LaithAlnajjar/personal-finance-tracker)** — Full-stack expense tracker featuring an automated CSV ingestion pipeline, deterministic rule-based categorization, and fallback matching for unmapped merchants.
 
 #### Links
